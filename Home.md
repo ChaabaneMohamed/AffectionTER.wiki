@@ -12,6 +12,6 @@ Souhaitant attribuer des options à un grand nombre d'élèves selon différente
 ### Index : 
 * [Manuel d'installation](link)
 * [Manuel d'utilisation](link)
-* [Spécification de l'algorithme](link)
+* [Spécification de l'algorithme](https://github.com/ChaabaneMohamed/AffectionTER/wiki/Sp%C3%A9cification-de-l'algorithme)
 * [Explication techniques](link)
 * [Bugs & TODO list](link)
