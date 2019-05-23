@@ -27,7 +27,9 @@ TANT QUE il reste des étudiants affecter faire :
         Soit E(L) l'étudiant au sommet de la liste L
         On regarde n le nombre de crédit de E(L)
 
-    Choisir E avec le plus grand n et l'affecté si c'est possible
-    On met a jour les listes*    
+    Choisir E avec le plus grand n et l'affecter si c'est possible
+    Mettre à jour les listes*   
+ 
+FIN TANT QUE
 ```
 * L'étudiant n'ayant plus à être affecté on le supprime des autres listes pour faire "remonter" d'une position les élèves pas encore affecté
