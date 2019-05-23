@@ -22,13 +22,12 @@ Dans toutes ces listes on va mélanger entre eux tous les étudiants qui ont le 
 
 On utilise ensuite l'algorithme suivant :
 ```
-Tant qu'il reste des étudiants affecter faire : 
-	Pour chaque liste d'étudiant : 
-		Regarder l'étudiant en haut de la liste et son nombre de crédits
+TANT QUE il reste des étudiants affecter faire : 
+    Pour chaque liste d'UE L : 
+        Soit E(L) l'étudiant au sommet de la liste L
+        On regarde n le nombre de crédit de E(L)
 
-	Affecter celui avec le plus de crédits à l'UE correspondant à la liste
-
-
-
-
+    Choisir E avec le plus grand n et l'affecté si c'est possible
+    On met a jour les listes*    
 ```
+* L'étudiant n'ayant plus à être affecté on le supprime des autres listes pour faire "remonter" d'une position les élèves pas encore affecté
