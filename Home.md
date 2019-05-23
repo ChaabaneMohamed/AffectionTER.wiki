@@ -10,5 +10,8 @@ Souhaitant attribuer des options à un grand nombre d'élèves selon différente
 * Anthony PINATEL: anthony.pinatel@etu.univ-amu.fr
 
 ### Index : 
+* [Manuel d'installation](link)
 * [Manuel d'utilisation](link)
-* [Spécification du système de crédit](link)
+* [Spécification de l'algorithme](link)
+* [Explication techniques](link)
+* [Bugs & TODO list](link)
