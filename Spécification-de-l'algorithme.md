@@ -22,22 +22,13 @@ Dans toutes ces listes on va mélanger entre eux tous les étudiants qui ont le 
 
 On utilise ensuite l'algorithme suivant :
 ```
-Pour i de 1 jusqu'à n le nombre d'UE
-	
-	Pour tout les étudiants pas affecté on va regarder leur choix numéro i, Ci
-	Soit L, la liste de l'UE correspondant à l'UE Ci
-	Regarder dans L la position P de Etu
+Tant qu'il reste des étudiants affecter faire : 
+	Pour chaque liste d'étudiant : 
+		Regarder l'étudiant en haut de la liste et son nombre de crédits
 
-	Si P < effectif restant de L
-		Alors Etu est affecté à Ci
-		Supprimer Etu de toutes les listes d'UE*
-		Réduire de 1 l'effectif de L
+	Affecter celui avec le plus de crédits à l'UE correspondant à la liste
 
-	Sinon rien faire, on passe à l'étudiant suivant.
 
-	Si on a affecté au moins 1 étudiant, on modifie pas i. **
-	Sinon on incrémente normalement i.
 
-Fin de la boucle pour.
 
 ```
