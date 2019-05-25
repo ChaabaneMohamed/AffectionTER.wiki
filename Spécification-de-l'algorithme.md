@@ -32,4 +32,4 @@ TANT QUE il reste des étudiants affecter faire :
  
 FIN TANT QUE
 ```
-* L'étudiant n'ayant plus à être affecté on le supprime des autres listes pour faire "remonter" d'une position les élèves pas encore affecté
+\* L'étudiant n'ayant plus à être affecté on le supprime des autres listes pour faire "remonter" d'une position les élèves pas encore affecté
