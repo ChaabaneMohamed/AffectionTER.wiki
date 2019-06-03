@@ -7,7 +7,7 @@ Le premier choix correspond à l'UE.
 
 ## Qu'est ce que le système de crédits ?
 
-Pour commencer définissons le terme de crédits, si nous avons un nombre « n » d’UE, l’étudiant se verra attribuer la somme de « 2*n » crédits.
+Pour commencer définissons le terme de crédits, si nous avons un nombre « n » d’UE, l’étudiant se verra attribuer la somme de « n(n-1)/2 » crédits si n>5 sinon 10 crédits.
 
 Les crédits ne peuvent pas être répartie n’importe comment. 
 -    Au plus 70% des crédits peuvent être placés sur une UE.
