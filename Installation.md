@@ -6,6 +6,7 @@ Prérequis:
 
 ## Création de l'utilisateur Tomcat
 `$ sudo groupadd tomcat`
+
 `$ sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat`
 
 ## Tomcat installation
