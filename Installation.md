@@ -52,3 +52,8 @@ Pour le bon fonctionnement de site, nous avons besoin de lancer des ficher scrip
 
 On utilise cette commande pour lancer un fichier .sql:
 ```\. <lien-du-script>;```  
+
+Il faudra donc lancer dans l'ordre les fichier createBD.sql puis scriptBD.sql 
+
+### Expoter le projet vers le serveur
+Pour cela il suffit d'exporter le projet en .war a partir de l'IDE et de placer le fichier .war dans le dossier webapps de tomcat.
