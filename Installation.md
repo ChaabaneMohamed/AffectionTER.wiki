@@ -1,13 +1,14 @@
-Installation de tomcat
+### Installation de tomcat
 Prérequis:
 
-JDK 11
-Serveur Ubuntu 16.04
-Création de l'utilisateur Tomcat
+* JDK 11
+* Serveur Ubuntu 16.04
+
+## ### Création de l'utilisateur Tomcat
 $ sudo groupadd tomcat
 $ sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat
 
-Tomcat installation
+## Tomcat installation
 $ cd /tmp
 $ curl -O <adresse du tar.gz>
 
@@ -22,7 +23,7 @@ $ sudo chmod -R g+r conf
 $ sudo chmod g+x conf
 $ sudo chown -R tomcat webapps/ work/ temp/ logs/
 
-Systemd service file
+## Systemd service file
 Mise à jour de jdk
 $ sudo update-java-alternatives -l
 
@@ -32,10 +33,10 @@ Recharger le deamon
 $ sudo systemctl daemon-reload
 Démarrer le service Tomcat $ sudo systemctl start tomcat Vérifier si le status est running $ sudo systemctl status tomcat
 
-Parefeu
+## Parefeu
 Tomcat utilise le port :8080 $ sudo ufw allow 8080
 
 Vérifier si l'accès est possible http://server_domain_or_IP:8080 $ sudo systemctl enable tomcat
 
-Installation de mysql
+### Installation de mysql
 $ sudo apt-get install mysql-server``` Démarrer mysql $ systemctl start mysqlAutoriser le lancement de mysql au reboot$ systemctl enable mysql```
