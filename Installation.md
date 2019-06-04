@@ -46,3 +46,9 @@ Démarrer mysql
 ````$ systemctl start mysql```
 Autoriser le lancement de mysql au reboot
 ```$ systemctl enable mysql```
+
+### Script
+Pour le bon fonctionnement de site, nous avons besoin de lancer des ficher script afin de mettre en place la base de donnée.
+
+On utilise cette commande pour lancer un fichier .sql:
+```\. <lien-du-script>;```  
