@@ -1,8 +1,8 @@
 ### Installation de tomcat
 Prérequis:
 
-* JDK 11
-* Serveur Ubuntu 16.04
+`* JDK 11`
+`* Serveur Ubuntu 16.04`
 
 ## Création de l'utilisateur Tomcat
 $ sudo groupadd tomcat
