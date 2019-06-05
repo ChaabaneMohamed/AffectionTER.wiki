@@ -1,1 +1,2 @@
-screen + expliqué comment ca marche
+## Manuel d'utilisation pour les étudiants : 
+Après avoir reçu un mail avec un token unique attribué, l'étudiant arrivera sur la page d'accueil du site réservée aux élèves. Il aura alors un aperçu des options disponibles ainsi que leurs description, qu'il devra classer par ordre de préférence, et valider ses choix. Ceux-ci seront alors envoyés dans la base de donnée afin d'être utilisés par l'algorithme d'affectation des options dans un second temps.
