@@ -10,7 +10,7 @@ Souhaitant attribuer des options à un grand nombre d'élèves selon différente
 * Anthony PINATEL: anthony.pinatel@etu.univ-amu.fr
 
 ### Index : 
-* [Manuel d'installation](link)
+* [Manuel d'installation](https://github.com/ChaabaneMohamed/AffectionTER/wiki/Installation)
 * [Manuel d'utilisation](https://github.com/ChaabaneMohamed/AffectionTER/wiki/Manuel-d'utilisation)
 * [Spécification de l'algorithme](https://github.com/ChaabaneMohamed/AffectionTER/wiki/Sp%C3%A9cification-de-l'algorithme)
 * [Explication techniques](link)
